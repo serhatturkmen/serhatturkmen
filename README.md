@@ -84,8 +84,7 @@ masaüstü tarafında **Rust + Tauri** ile de denemeler yapıyorum.
 ### `> cat ./github-stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=serhatturkmen&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=B91C1C" alt="GitHub istatistikleri" />
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=serhatturkmen&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=F97316&hide=css,html&langs_count=8" alt="En çok kullanılan diller" />
+  <img src="./github-metrics.svg" width="100%" alt="GitHub istatistikleri" />
 </p>
 
 <p align="center">
