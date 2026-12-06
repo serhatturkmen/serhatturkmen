@@ -84,8 +84,15 @@ masaüstü tarafında **Rust + Tauri** ile de denemeler yapıyorum.
 ### `> cat ./github-stats`
 
 <p align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub istatistikleri" />
+  <img src="./metrics-isocalendar.svg" width="100%" alt="3D katkı takvimi" />
 </p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./metrics-summary.svg" width="100%" alt="Profil özeti" /></td>
+    <td width="50%" valign="top"><img src="./metrics-languages.svg" width="100%" alt="En çok kullanılan diller" /></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=serhatturkmen&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub streak" />
