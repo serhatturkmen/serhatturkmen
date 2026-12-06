@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=%3E+Rails+Developer+%40+Protein;%3E+Ruby+on+Rails+%C2%B7+REST+%26+GraphQL+API;%3E+React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+Flask;%3E+Temiz+kod%2C+s%C3%BCrd%C3%BCr%C3%BClebilir+mimari" alt="Rails Developer @ Protein | Ruby on Rails, REST & GraphQL API | React, React Native, Node.js, Flask" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=%3E+Rails+Developer+%C2%B7+5+y%C4%B1l+deneyim;%3E+Ruby+on+Rails+%C2%B7+REST+%26+GraphQL+API;%3E+React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+Flask;%3E+Temiz+kod%2C+s%C3%BCrd%C3%BCr%C3%BClebilir+mimari" alt="Rails Developer · 5 yıl deneyim | Ruby on Rails, REST & GraphQL API | React, React Native, Node.js, Flask" />
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
 ### `> whoami`
 
 Trakya Üniversitesi Bilgisayar Teknolojileri ve Bilişim Sistemleri mezunu bir
-yazılım geliştiricisiyim. Şu anda **Protein**'de Ruby on Rails geliştiricisi
-olarak çalışıyorum; web servislerini, API'leri ve onları kullanan arayüzleri
-baştan sona tasarlamayı seviyorum.
+yazılım geliştiricisiyim. Yaklaşık 5 yıl boyunca **Protein**'de Ruby on Rails
+geliştiricisi olarak çalıştım; web servislerini, API'leri ve onları kullanan
+arayüzleri baştan sona tasarlamayı seviyorum.
 
 Rails ekosistemi ana alanım. Yan tarafta React, React Native, Node.js ve Flask
 ile farklı yığınlarda ürün geliştirerek bakış açımı geniş tutuyorum. Şu sıralar
@@ -84,15 +84,9 @@ masaüstü tarafında **Rust + Tauri** ile de denemeler yapıyorum.
 ### `> cat ./github-stats`
 
 <p align="center">
-  <img src="./metrics-isocalendar.svg" width="100%" alt="3D katkı takvimi" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=serhatturkmen&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=B91C1C" alt="GitHub istatistikleri" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=serhatturkmen&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=F97316&hide=css,html&langs_count=8" alt="En çok kullanılan diller" />
 </p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="./metrics-summary.svg" width="100%" alt="Profil özeti" /></td>
-    <td width="50%" valign="top"><img src="./metrics-languages.svg" width="100%" alt="En çok kullanılan diller" /></td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=serhatturkmen&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub streak" />
@@ -101,7 +95,6 @@ masaüstü tarafında **Rust + Tauri** ile de denemeler yapıyorum.
 ### `> cat ./links`
 
 <p>
-  <a href="https://sturkmen.site/"><img src="https://img.shields.io/badge/Portfolyo-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F97316" alt="Portfolyo" /></a>
   <a href="https://www.linkedin.com/in/muhammed-serhat-t%C3%BCrkmen/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mserhatturkmen.wordpress.com/"><img src="https://img.shields.io/badge/Blog-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" /></a>
   <a href="https://www.hackerrank.com/mserhatturkmen1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
