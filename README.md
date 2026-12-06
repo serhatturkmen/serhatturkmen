@@ -95,6 +95,7 @@ masaüstü tarafında **Rust + Tauri** ile de denemeler yapıyorum.
 ### `> cat ./links`
 
 <p>
+  <a href="https://sturkmen.site/"><img src="https://img.shields.io/badge/Portfolyo-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F97316" alt="Portfolyo" /></a>
   <a href="https://www.linkedin.com/in/muhammed-serhat-t%C3%BCrkmen/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mserhatturkmen.wordpress.com/"><img src="https://img.shields.io/badge/Blog-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" /></a>
   <a href="https://www.hackerrank.com/mserhatturkmen1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
